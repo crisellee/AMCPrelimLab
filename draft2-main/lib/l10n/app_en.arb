@@ -1,0 +1,7 @@
+{
+  "login": "Login",
+  "email": "Email",
+  "password": "Password",
+  "loginButton": "Login",
+  "dontHaveAnAccount": "Don't have an account? Sign up"
+}
